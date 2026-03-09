@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "appName": "PES Editor — Plataforma de Recriação de Jogadores Históricos",
+    "version": "2.0",
+    "exportDate": "2026-03-06T03:58:08.646Z",
+    "baseGame": "PES 2013 PC",
+    "supabaseProjectId": "mdsjgjtlpieprfgzpigf"
+  },
+  "database": {
+    "tables": {
+      "pes": {
+        "description": "Tabela principal de jogadores (Tabela_1 — 26 atributos + skills P/S/H)",
+        "count": 7939
+      },
+      "PES": {
+        "description": "Tabela espelho com created_at/updated_at",
+        "count": "shared with pes"
+      },
+      "staff": {
+        "description": "Staff técnico (treinadores, auxiliares, olheiros etc.)",
+        "count": 70
+      },
+      "players": {
+        "description": "Tabela auxiliar para importações externas",
+        "count": 7939
+      },
+      "pes_backup": {
+        "description": "Backup da tabela pes (read-only)"
+      },
+      "Lista de Jogadores": {
+        "description": "Lista complementar de jogadores"
+      },
+      "user_roles": {
+        "description": "RBAC — papéis de usuário (admin, user)"
+      },
+      "etl_processed_data": {
+        "description": "Dados processados por ETL linguístico"
+      },
+      "web_crawl_data": {
+        "description": "Dados de web crawling de fontes primárias"
+      },
+      "deleted_players_log": {
+        "description": "Log de jogadores deletados"
+      }
+    },
+    "statistics": {
+      "totalPlayers": 7939,
+      "distinctNationalities": 80,
+      "distinctPositions": 14,
+      "nationalities": [
+        "Algeria",
+        "Argentina",
+        "Australia",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Brazil",
+        "Bulgaria",
+        "Cameroon",
+        "Chile",
+        "Colombia",
+        "Croatia",
+        "Czech Republic",
+        "Denmark",
+        "Ecuador",
+        "Egypt",
+        "England",
+        "France",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Ivory Coast",
+        "Japan",
+        "Mexico",
+        "Morocco",
+        "Netherlands",
+        "New Zealand",
+        "Nigeria",
+        "Northern Ireland",
+        "Norway",
+        "Paraguay",
+        "Peru",
+        "Poland",
+        "Portugal",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Tunisia",
+        "Turkey",
+        "Ukraine",
+        "Uruguay",
+        "Venezuela",
+        "Wales",
+        "Австрия",
+        "Албания",
+        "Антигуа и Барбуда",
+        "Барбадос",
+        "Бахрейн",
+        "Буркина-Фасо",
+        "Венгрия",
+        "Гондурас",
+        "Замбия",
+        "Израиль",
+        "Индия",
+        "Иран",
+        "Кабо-Верде",
+        "Конго",
+        "Литва",
+        "Македония",
+        "Мали",
+        "Республика Корея",
+        "Сальвадор",
+        "Саудовская Аравия",
+        "Сенегал",
+        "Того",
+        "Тринидад и Тобаго",
+        "Филиппины",
+        "Финляндия",
+        "Черногория",
+        "Шотландия",
+        "Экваториальная Гвинея",
+        "Эфиопия",
+        "Южно-Африканская Респ.",
+        "Ямайка"
+      ],
+      "positions": [
+        "AMF",
+        "CB",
+        "CF",
+        "CMF",
+        "CWP",
+        "DMF",
+        "GK",
+        "LB",
+        "LMF",
+        "LWF",
+        "RB",
+        "RMF",
+        "RWF",
+        "SS"
+      ]
+    }
+  },
+  "userConfig": {
+    "customFormations": null,
+    "glossaryCustomizations": {}
+  },
+  "layout": {
+    "tabs": [
+      {
+        "name": "Jogadores",
+        "description": "Lista paginada de jogadores com busca, edição inline, Tabela_1, adicionar/editar/deletar jogadores.",
+        "subFeatures": [
+          "PlayerList",
+          "PlayerAddDialog",
+          "PlayerEditDialog",
+          "PlayerTabela1"
+        ]
+      },
+      {
+        "name": "Staff",
+        "description": "Lista de staff técnico (treinadores, auxiliares, olheiros) com visualização, adição e edição.",
+        "subFeatures": [
+          "StaffList",
+          "StaffAddDialog",
+          "StaffEditDialog",
+          "StaffViewDialog"
+        ]
+      },
+      {
+        "name": "Busca e Análise",
+        "description": "Busca avançada com filtros, comparação de jogadores, analytics e gráficos.",
+        "subFeatures": [
+          "SearchAndAnalyticsNew",
+          "PlayerComparison",
+          "PlayerAnalytics",
+          "SimplifiedSearch"
+        ]
+      },
+      {
+        "name": "Opções",
+        "description": "Sub-abas: Upload e Análise, Histórico, Busca Inteligente, Chat com IA, Sistema de Revisão, Criar Formação, Glossário.",
+        "subTabs": [
+          {
+            "name": "Upload e Análise",
+            "description": "Upload de arquivos para análise linguística + Recriação por IA"
+          },
+          {
+            "name": "Histórico",
+            "description": "Histórico de arquivos processados + Exportação JSON do estado do app"
+          },
+          {
+            "name": "Busca Inteligente",
+            "description": "PlayerSearchManager"
+          },
+          {
+            "name": "Chat com IA",
+            "description": "Chat inteligente sobre análises de arquivos"
+          },
+          {
+            "name": "Sistema de Revisão",
+            "description": "SeasonalReviewDashboard"
+          },
+          {
+            "name": "Criar Formação",
+            "description": "FormationCreator"
+          },
+          {
+            "name": "Glossário",
+            "description": "Glossário editável"
+          }
+        ]
+      }
+    ]
+  },
+  "tabela1": {
+    "description": "26 atributos principais dos jogadores (escala 1-99 para atributos 1-23, escala 1-8 para atributos 24-26)"
+  },
+  "sessionHistory": []
+}
